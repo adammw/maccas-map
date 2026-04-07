@@ -2,7 +2,7 @@
   {
     "name": "Aioli Sauce Tub",
     "slug": "aioli-sauce-tub-a252b91b",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -10,7 +10,7 @@
   {
     "name": "Apple Crumble Muffin",
     "slug": "apple-crumble-muffin-31b4c09f",
-    "storeCount": 951,
+    "storeCount": 1069,
     "minPrice": 300,
     "maxPrice": 590,
     "favorite": false
@@ -18,7 +18,7 @@
   {
     "name": "Apple Juice 250mL",
     "slug": "apple-juice-250ml-e9b8e587",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 300,
     "maxPrice": 570,
     "favorite": false
@@ -26,39 +26,39 @@
   {
     "name": "Apple Slices",
     "slug": "apple-slices-e22e09aa",
-    "storeCount": 954,
+    "storeCount": 1074,
     "minPrice": 245,
-    "maxPrice": 485,
+    "maxPrice": 495,
     "favorite": false
   },
   {
     "name": "BBQ Bacon Angus",
     "slug": "bbq-bacon-angus-90592b97",
-    "storeCount": 931,
+    "storeCount": 1051,
     "minPrice": 1035,
-    "maxPrice": 1325,
+    "maxPrice": 1490,
     "favorite": false
   },
   {
     "name": "Bacon & Egg McMuffin",
     "slug": "bacon-egg-mcmuffin-7c36bd77",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 545,
-    "maxPrice": 730,
+    "maxPrice": 870,
     "favorite": false
   },
   {
     "name": "Bacon, Egg & Cheese McGriddles®",
     "slug": "bacon-egg-cheese-mcgriddles-3ab38306",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 745,
-    "maxPrice": 930,
+    "maxPrice": 1070,
     "favorite": false
   },
   {
     "name": "Banana Bread",
     "slug": "banana-bread-dbdb83de",
-    "storeCount": 925,
+    "storeCount": 1040,
     "minPrice": 400,
     "maxPrice": 595,
     "favorite": false
@@ -66,23 +66,23 @@
   {
     "name": "Barbecue Sauce",
     "slug": "barbecue-sauce-a88d7a85",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
-    "maxPrice": 110,
+    "maxPrice": 115,
     "favorite": false
   },
   {
     "name": "Berry Blast & Sprite®",
     "slug": "berry-blast-sprite-97cdebbf",
-    "storeCount": 504,
-    "minPrice": 530,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 715,
     "favorite": false
   },
   {
     "name": "Berry McPop",
     "slug": "berry-mcpop-97354449",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 150,
     "maxPrice": 150,
     "favorite": false
@@ -90,47 +90,47 @@
   {
     "name": "Big Arch",
     "slug": "big-arch-f7a40c81",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1195,
-    "maxPrice": 1405,
+    "maxPrice": 1575,
     "favorite": false
   },
   {
     "name": "Big Breakfast Deal",
     "slug": "big-breakfast-deal-b683d91d",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1475,
-    "maxPrice": 1515,
+    "maxPrice": 1525,
     "favorite": false
   },
   {
     "name": "Big Brekkie Burger",
     "slug": "big-brekkie-burger-f2b3e65f",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 890,
-    "maxPrice": 1140,
+    "maxPrice": 1315,
     "favorite": false
   },
   {
     "name": "Big Mac",
     "slug": "big-mac-06ebfc62",
-    "storeCount": 956,
-    "minPrice": 755,
-    "maxPrice": 975,
+    "storeCount": 1076,
+    "minPrice": 730,
+    "maxPrice": 1035,
     "favorite": true
   },
   {
     "name": "Big Mac ",
     "slug": "big-mac-e170b13c",
-    "storeCount": 956,
-    "minPrice": 755,
-    "maxPrice": 975,
+    "storeCount": 1076,
+    "minPrice": 730,
+    "maxPrice": 1035,
     "favorite": false
   },
   {
     "name": "Big Mac Special Sauce",
     "slug": "big-mac-special-sauce-14824cde",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -138,7 +138,7 @@
   {
     "name": "Biscoff McPop",
     "slug": "biscoff-mcpop-6190b522",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 150,
     "maxPrice": 150,
     "favorite": false
@@ -146,55 +146,55 @@
   {
     "name": "Bistro Béarnaise Angus",
     "slug": "bistro-b-arnaise-angus-f8125aa8",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1335,
-    "maxPrice": 1645,
+    "maxPrice": 1750,
     "favorite": false
   },
   {
     "name": "Bistro Béarnaise Double Angus",
     "slug": "bistro-b-arnaise-double-angus-a0529883",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1685,
-    "maxPrice": 1995,
+    "maxPrice": 2100,
     "favorite": false
   },
   {
     "name": "Bottled Water 250mL",
     "slug": "bottled-water-250ml-609293a9",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 365,
-    "maxPrice": 515,
+    "maxPrice": 560,
     "favorite": false
   },
   {
     "name": "Bottled Water 600mL",
     "slug": "bottled-water-600ml-073918e0",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 300,
-    "maxPrice": 615,
+    "maxPrice": 640,
     "favorite": false
   },
   {
     "name": "Brekkie McWrap",
     "slug": "brekkie-mcwrap-e8a3690d",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 665,
-    "maxPrice": 860,
+    "maxPrice": 1000,
     "favorite": false
   },
   {
     "name": "Brown Sugar Shaken Espresso with Oat Milk",
     "slug": "brown-sugar-shaken-espresso-with-oat-milk-cf397877",
-    "storeCount": 504,
-    "minPrice": 610,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 790,
     "favorite": false
   },
   {
     "name": "Cafe Butter",
     "slug": "cafe-butter-2e6e54c7",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 0,
     "maxPrice": 30,
     "favorite": false
@@ -202,23 +202,23 @@
   {
     "name": "CalciYum™ Chocolate",
     "slug": "calciyum-chocolate-89b08553",
-    "storeCount": 954,
+    "storeCount": 1073,
     "minPrice": 300,
-    "maxPrice": 585,
+    "maxPrice": 645,
     "favorite": false
   },
   {
     "name": "Caramel Sundae",
     "slug": "caramel-sundae-58d18b54",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 400,
-    "maxPrice": 500,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Cheese & Tomato Toastie",
     "slug": "cheese-tomato-toastie-0c333e92",
-    "storeCount": 925,
+    "storeCount": 1043,
     "minPrice": 475,
     "maxPrice": 675,
     "favorite": false
@@ -226,15 +226,15 @@
   {
     "name": "Cheeseburger",
     "slug": "cheeseburger-7ea624cb",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 415,
-    "maxPrice": 625,
+    "maxPrice": 660,
     "favorite": true
   },
   {
     "name": "Cheesy Toastie",
     "slug": "cheesy-toastie-ae8cb9bc",
-    "storeCount": 904,
+    "storeCount": 1022,
     "minPrice": 450,
     "maxPrice": 610,
     "favorite": false
@@ -242,15 +242,15 @@
   {
     "name": "Chicken & Bacon McMuffin",
     "slug": "chicken-bacon-mcmuffin-21100c98",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 675,
-    "maxPrice": 875,
+    "maxPrice": 995,
     "favorite": false
   },
   {
     "name": "Chicken 'n' Cheese",
     "slug": "chicken-n-cheese-a1513d89",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 350,
     "maxPrice": 350,
     "favorite": false
@@ -266,31 +266,31 @@
   {
     "name": "Chicken McMuffin",
     "slug": "chicken-mcmuffin-c6f6427a",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 580,
-    "maxPrice": 760,
+    "maxPrice": 895,
     "favorite": false
   },
   {
     "name": "Chicken McNuggets - 10pc",
     "slug": "chicken-mcnuggets-10pc-684fe763",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 925,
-    "maxPrice": 1180,
+    "maxPrice": 1295,
     "favorite": false
   },
   {
     "name": "Chicken McNuggets - 20pc",
     "slug": "chicken-mcnuggets-20pc-5eb020bb",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1245,
-    "maxPrice": 1880,
+    "maxPrice": 2020,
     "favorite": false
   },
   {
     "name": "Chicken McNuggets - 3pc",
     "slug": "chicken-mcnuggets-3pc-9358a097",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 475,
     "maxPrice": 695,
     "favorite": false
@@ -298,15 +298,15 @@
   {
     "name": "Chicken McNuggets - 40pc",
     "slug": "chicken-mcnuggets-40pc-09b5a064",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 2265,
-    "maxPrice": 2875,
+    "maxPrice": 2945,
     "favorite": false
   },
   {
     "name": "Chicken McNuggets - 6pc",
     "slug": "chicken-mcnuggets-6pc-6fd3c7f7",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 725,
     "maxPrice": 1050,
     "favorite": false
@@ -314,15 +314,15 @@
   {
     "name": "Choc Coconut Frappé",
     "slug": "choc-coconut-frapp-697e6713",
-    "storeCount": 504,
-    "minPrice": 560,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 860,
     "favorite": false
   },
   {
     "name": "Choc McPop",
     "slug": "choc-mcpop-3b012839",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 150,
     "maxPrice": 150,
     "favorite": false
@@ -330,7 +330,7 @@
   {
     "name": "Chocolate Frappé",
     "slug": "chocolate-frapp-efc71b55",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 545,
     "maxPrice": 765,
     "favorite": false
@@ -338,31 +338,31 @@
   {
     "name": "Chocolate Shake",
     "slug": "chocolate-shake-de772e04",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 460,
-    "maxPrice": 640,
+    "maxPrice": 775,
     "favorite": false
   },
   {
     "name": "Classic Angus",
     "slug": "classic-angus-3c15b72b",
-    "storeCount": 931,
+    "storeCount": 1051,
     "minPrice": 985,
-    "maxPrice": 1295,
+    "maxPrice": 1400,
     "favorite": false
   },
   {
     "name": "Classic Chicken McWrap",
     "slug": "classic-chicken-mcwrap-29a998ce",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 995,
-    "maxPrice": 1295,
+    "maxPrice": 1350,
     "favorite": false
   },
   {
     "name": "Coffee & McCafé Add On",
     "slug": "coffee-mccaf-add-on-4c49bef7",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 350,
     "maxPrice": 860,
     "favorite": false
@@ -370,7 +370,7 @@
   {
     "name": "Coffee Frappé",
     "slug": "coffee-frapp-c5ed63db",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 540,
     "maxPrice": 750,
     "favorite": false
@@ -378,23 +378,23 @@
   {
     "name": "Coke®",
     "slug": "coke-292adb4b",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 295,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Coke® Zero Sugar",
     "slug": "coke-zero-sugar-eae99586",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 295,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Crispy Chicken Snack Wrap",
     "slug": "crispy-chicken-snack-wrap-36e6694e",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 440,
     "maxPrice": 695,
     "favorite": false
@@ -402,7 +402,7 @@
   {
     "name": "Demon Sauce",
     "slug": "demon-sauce-841e8f8a",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -410,39 +410,39 @@
   {
     "name": "Derpy McFlurry",
     "slug": "derpy-mcflurry-c3cb6580",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 500,
-    "maxPrice": 615,
+    "maxPrice": 640,
     "favorite": false
   },
   {
     "name": "Double Bacon & Egg McMuffin",
     "slug": "double-bacon-egg-mcmuffin-9b2e2031",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 650,
-    "maxPrice": 845,
+    "maxPrice": 985,
     "favorite": false
   },
   {
     "name": "Double Big Mac",
     "slug": "double-big-mac-e85e390c",
-    "storeCount": 953,
+    "storeCount": 1072,
     "minPrice": 920,
-    "maxPrice": 1180,
+    "maxPrice": 1255,
     "favorite": false
   },
   {
     "name": "Double Cheeseburger",
     "slug": "double-cheeseburger-9dae2cbc",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 600,
-    "maxPrice": 820,
+    "maxPrice": 895,
     "favorite": false
   },
   {
     "name": "Double Choc Muffin",
     "slug": "double-choc-muffin-e25d0d2a",
-    "storeCount": 951,
+    "storeCount": 1069,
     "minPrice": 300,
     "maxPrice": 590,
     "favorite": false
@@ -450,57 +450,57 @@
   {
     "name": "Double Filet-O-Fish",
     "slug": "double-filet-o-fish-fe4cd917",
-    "storeCount": 955,
+    "storeCount": 1075,
     "minPrice": 840,
-    "maxPrice": 1055,
+    "maxPrice": 1130,
     "favorite": false
   },
   {
     "name": "Double McChicken",
     "slug": "double-mcchicken-7f694189",
-    "storeCount": 955,
+    "storeCount": 1075,
     "minPrice": 945,
-    "maxPrice": 1210,
+    "maxPrice": 1315,
     "favorite": false
   },
   {
     "name": "Double Quarter Pounder",
     "slug": "double-quarter-pounder-95525e23",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 975,
-    "maxPrice": 1240,
+    "maxPrice": 1410,
     "favorite": false
   },
   {
     "name": "Double Sausage & Egg McMuffin",
     "slug": "double-sausage-egg-mcmuffin-f3bdb3db",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 695,
-    "maxPrice": 885,
+    "maxPrice": 1050,
     "favorite": false
   },
   {
     "name": "Double Sausage McMuffin",
     "slug": "double-sausage-mcmuffin-79e0d348",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 595,
-    "maxPrice": 840,
+    "maxPrice": 980,
     "favorite": false
   },
   {
     "name": "Fanta®",
     "slug": "fanta-02f411c3",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 295,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Fanta® Raspberry",
     "slug": "fanta-raspberry-31783294",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 295,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
@@ -514,23 +514,23 @@
   {
     "name": "Filet-O-Fish",
     "slug": "filet-o-fish-9c54756a",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 655,
-    "maxPrice": 835,
+    "maxPrice": 965,
     "favorite": false
   },
   {
     "name": "Fries",
     "slug": "fries-db720b37",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 285,
-    "maxPrice": 400,
+    "maxPrice": 490,
     "favorite": false
   },
   {
     "name": "Frozen Coke®",
     "slug": "frozen-coke-c904b68f",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 100,
     "maxPrice": 395,
     "favorite": false
@@ -538,7 +538,7 @@
   {
     "name": "Frozen Coke® Zero Sugar",
     "slug": "frozen-coke-zero-sugar-6933e669",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 100,
     "maxPrice": 100,
     "favorite": false
@@ -546,7 +546,7 @@
   {
     "name": "Frozen Coke® and Fanta® Flavours",
     "slug": "frozen-coke-and-fanta-flavours-b683817c",
-    "storeCount": 955,
+    "storeCount": 1075,
     "minPrice": 100,
     "maxPrice": 100,
     "favorite": false
@@ -554,15 +554,15 @@
   {
     "name": "HUNTR/X 10pc Chicken McNuggets",
     "slug": "huntr-x-10pc-chicken-mcnuggets-52f0da4c",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1620,
-    "maxPrice": 1990,
+    "maxPrice": 2200,
     "favorite": false
   },
   {
     "name": "Ham & Cheese Pocket",
     "slug": "ham-cheese-pocket-627a858b",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 250,
     "maxPrice": 250,
     "favorite": false
@@ -570,7 +570,7 @@
   {
     "name": "Ham & Cheese Toastie",
     "slug": "ham-cheese-toastie-d9032f82",
-    "storeCount": 925,
+    "storeCount": 1043,
     "minPrice": 495,
     "maxPrice": 710,
     "favorite": false
@@ -578,7 +578,7 @@
   {
     "name": "Ham, Cheese & Tomato Toastie",
     "slug": "ham-cheese-tomato-toastie-7af79e7b",
-    "storeCount": 925,
+    "storeCount": 1043,
     "minPrice": 565,
     "maxPrice": 775,
     "favorite": false
@@ -586,7 +586,7 @@
   {
     "name": "Hamburger",
     "slug": "hamburger-7aa99f13",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 200,
     "maxPrice": 200,
     "favorite": false
@@ -594,31 +594,31 @@
   {
     "name": "Hash Brown",
     "slug": "hash-brown-97f5d81c",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 200,
-    "maxPrice": 365,
+    "maxPrice": 380,
     "favorite": false
   },
   {
     "name": "Honey Sriracha Big Brekkie Burger",
     "slug": "honey-sriracha-big-brekkie-burger-e754f975",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 940,
-    "maxPrice": 1190,
+    "maxPrice": 1365,
     "favorite": false
   },
   {
     "name": "Honey Sriracha Mega Brekkie McWrap",
     "slug": "honey-sriracha-mega-brekkie-mcwrap-244a26cf",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 940,
-    "maxPrice": 1190,
+    "maxPrice": 1365,
     "favorite": false
   },
   {
     "name": "Hot Apple Pie",
     "slug": "hot-apple-pie-59c60732",
-    "storeCount": 952,
+    "storeCount": 1072,
     "minPrice": 200,
     "maxPrice": 450,
     "favorite": false
@@ -626,7 +626,7 @@
   {
     "name": "Hot Cake Syrup",
     "slug": "hot-cake-syrup-e7cadb81",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 90,
     "maxPrice": 160,
     "favorite": false
@@ -634,39 +634,39 @@
   {
     "name": "Hot Fudge Sundae",
     "slug": "hot-fudge-sundae-83da04eb",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 400,
-    "maxPrice": 500,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Hotcakes with Butter & Syrup",
     "slug": "hotcakes-with-butter-syrup-fad5e30b",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 625,
-    "maxPrice": 825,
+    "maxPrice": 935,
     "favorite": false
   },
   {
     "name": "Iced Golden Caramel Latte",
     "slug": "iced-golden-caramel-latte-a20b1ba5",
-    "storeCount": 504,
-    "minPrice": 720,
-    "maxPrice": 855,
+    "storeCount": 542,
+    "minPrice": 0,
+    "maxPrice": 880,
     "favorite": false
   },
   {
     "name": "Iced Velvet Mocha with Cold Foam",
     "slug": "iced-velvet-mocha-with-cold-foam-562d8299",
-    "storeCount": 504,
-    "minPrice": 760,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 920,
     "favorite": false
   },
   {
     "name": "Ketchup",
     "slug": "ketchup-24c60f77",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 0,
     "maxPrice": 40,
     "favorite": false
@@ -674,15 +674,15 @@
   {
     "name": "Kirks® Lemon, Lime & Bitters",
     "slug": "kirks-lemon-lime-bitters-7321410f",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 295,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Lemon Flavour Drink",
     "slug": "lemon-flavour-drink-6804733f",
-    "storeCount": 21,
+    "storeCount": 24,
     "minPrice": 405,
     "maxPrice": 480,
     "favorite": false
@@ -690,31 +690,31 @@
   {
     "name": "Lemon Style Drink (non-carbonated)",
     "slug": "lemon-style-drink-non-carbonated-f6405112",
-    "storeCount": 483,
-    "minPrice": 300,
+    "storeCount": 518,
+    "minPrice": 0,
     "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "M&M'S® MINIS McFlurry",
     "slug": "m-m-s-minis-mcflurry-f3dc1b21",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 500,
-    "maxPrice": 615,
+    "maxPrice": 640,
     "favorite": false
   },
   {
     "name": "Macca's Bundle For 2",
     "slug": "macca-s-bundle-for-2-30393b83",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 2595,
-    "maxPrice": 2695,
+    "maxPrice": 2795,
     "favorite": false
   },
   {
     "name": "Macca's Bundle For 4",
     "slug": "macca-s-bundle-for-4-b78baeca",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 3925,
     "maxPrice": 4695,
     "favorite": false
@@ -722,7 +722,7 @@
   {
     "name": "Macca's Bundle For 6",
     "slug": "macca-s-bundle-for-6-0ea1f6b4",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 5095,
     "maxPrice": 6495,
     "favorite": false
@@ -730,7 +730,7 @@
   {
     "name": "Macca's Mega Meal",
     "slug": "macca-s-mega-meal-6c1c6339",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1230,
     "maxPrice": 1695,
     "favorite": false
@@ -746,7 +746,7 @@
   {
     "name": "McCafe - Iced Matcha Latte",
     "slug": "mccafe-iced-matcha-latte-f20bd77b",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 470,
     "maxPrice": 630,
     "favorite": false
@@ -754,7 +754,7 @@
   {
     "name": "McCafe - Iced Strawberry Matcha Latte",
     "slug": "mccafe-iced-strawberry-matcha-latte-e3dee9ee",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 565,
     "maxPrice": 735,
     "favorite": false
@@ -762,7 +762,7 @@
   {
     "name": "McCafe - Matcha Latte",
     "slug": "mccafe-matcha-latte-a2d6b499",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 410,
     "maxPrice": 565,
     "favorite": false
@@ -770,7 +770,7 @@
   {
     "name": "McCafé - Babycino",
     "slug": "mccaf-babycino-4694f017",
-    "storeCount": 951,
+    "storeCount": 1069,
     "minPrice": 50,
     "maxPrice": 225,
     "favorite": false
@@ -778,7 +778,7 @@
   {
     "name": "McCafé - Cappuccino",
     "slug": "mccaf-cappuccino-0a453d5f",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 370,
     "maxPrice": 510,
     "favorite": false
@@ -786,7 +786,7 @@
   {
     "name": "McCafé - Chai Latté",
     "slug": "mccaf-chai-latt-1dc9f1b2",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 390,
     "maxPrice": 540,
     "favorite": false
@@ -794,7 +794,7 @@
   {
     "name": "McCafé - Espresso",
     "slug": "mccaf-espresso-da63cba9",
-    "storeCount": 950,
+    "storeCount": 1069,
     "minPrice": 245,
     "maxPrice": 460,
     "favorite": false
@@ -802,7 +802,7 @@
   {
     "name": "McCafé - Flat White",
     "slug": "mccaf-flat-white-22de07da",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 370,
     "maxPrice": 510,
     "favorite": false
@@ -810,7 +810,7 @@
   {
     "name": "McCafé - Hot Chocolate",
     "slug": "mccaf-hot-chocolate-61e8feb2",
-    "storeCount": 954,
+    "storeCount": 1074,
     "minPrice": 410,
     "maxPrice": 530,
     "favorite": false
@@ -818,7 +818,7 @@
   {
     "name": "McCafé - Iced Chai Latte",
     "slug": "mccaf-iced-chai-latte-78597201",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 495,
     "maxPrice": 685,
     "favorite": false
@@ -826,7 +826,7 @@
   {
     "name": "McCafé - Iced Chocolate",
     "slug": "mccaf-iced-chocolate-f5eb6d23",
-    "storeCount": 954,
+    "storeCount": 1074,
     "minPrice": 435,
     "maxPrice": 565,
     "favorite": false
@@ -834,7 +834,7 @@
   {
     "name": "McCafé - Iced Latte",
     "slug": "mccaf-iced-latte-4fbc7250",
-    "storeCount": 955,
+    "storeCount": 1075,
     "minPrice": 435,
     "maxPrice": 610,
     "favorite": false
@@ -842,7 +842,7 @@
   {
     "name": "McCafé - Iced Long Black",
     "slug": "mccaf-iced-long-black-30d2af14",
-    "storeCount": 954,
+    "storeCount": 1074,
     "minPrice": 400,
     "maxPrice": 580,
     "favorite": false
@@ -850,7 +850,7 @@
   {
     "name": "McCafé - Iced Mocha",
     "slug": "mccaf-iced-mocha-441c0392",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 470,
     "maxPrice": 630,
     "favorite": false
@@ -858,7 +858,7 @@
   {
     "name": "McCafé - Latté",
     "slug": "mccaf-latt-2e17996f",
-    "storeCount": 954,
+    "storeCount": 1074,
     "minPrice": 370,
     "maxPrice": 510,
     "favorite": false
@@ -866,7 +866,7 @@
   {
     "name": "McCafé - Long Black",
     "slug": "mccaf-long-black-b3d3a582",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 370,
     "maxPrice": 510,
     "favorite": false
@@ -874,7 +874,7 @@
   {
     "name": "McCafé - Macchiato",
     "slug": "mccaf-macchiato-e3b72d8a",
-    "storeCount": 952,
+    "storeCount": 1071,
     "minPrice": 245,
     "maxPrice": 460,
     "favorite": false
@@ -882,7 +882,7 @@
   {
     "name": "McCafé - Mocha",
     "slug": "mccaf-mocha-69ee903e",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 420,
     "maxPrice": 560,
     "favorite": false
@@ -890,7 +890,7 @@
   {
     "name": "McCafé - Piccolo Latté",
     "slug": "mccaf-piccolo-latt-3d1cd0ec",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 290,
     "maxPrice": 470,
     "favorite": false
@@ -898,7 +898,7 @@
   {
     "name": "McCafé Deluxe Iced Coffee",
     "slug": "mccaf-deluxe-iced-coffee-0b37dd05",
-    "storeCount": 953,
+    "storeCount": 1073,
     "minPrice": 485,
     "maxPrice": 810,
     "favorite": false
@@ -906,23 +906,23 @@
   {
     "name": "McCafé Flavoured Iced Latte",
     "slug": "mccaf-flavoured-iced-latte-d4ff003d",
-    "storeCount": 952,
+    "storeCount": 1072,
     "minPrice": 535,
-    "maxPrice": 690,
+    "maxPrice": 695,
     "favorite": false
   },
   {
     "name": "McChicken",
     "slug": "mcchicken-346e3528",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 700,
-    "maxPrice": 945,
+    "maxPrice": 1055,
     "favorite": false
   },
   {
     "name": "McChicken Sauce",
     "slug": "mcchicken-sauce-a3302fb3",
-    "storeCount": 955,
+    "storeCount": 1075,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -930,23 +930,23 @@
   {
     "name": "McCrispy®",
     "slug": "mccrispy-1a13b7e1",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 895,
-    "maxPrice": 1145,
+    "maxPrice": 1255,
     "favorite": false
   },
   {
     "name": "McCrispy® Deluxe",
     "slug": "mccrispy-deluxe-cb14a148",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1040,
-    "maxPrice": 1305,
+    "maxPrice": 1390,
     "favorite": false
   },
   {
     "name": "McDonaldland Cookies",
     "slug": "mcdonaldland-cookies-6c45abd4",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 100,
     "maxPrice": 310,
     "favorite": false
@@ -954,23 +954,23 @@
   {
     "name": "McGriddle Cakes",
     "slug": "mcgriddle-cakes-f61dafc3",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 365,
-    "maxPrice": 640,
+    "maxPrice": 655,
     "favorite": false
   },
   {
     "name": "McSpicy ",
     "slug": "mcspicy-37d69e69",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 980,
-    "maxPrice": 1250,
+    "maxPrice": 1355,
     "favorite": false
   },
   {
     "name": "McWings® - 10pc",
     "slug": "mcwings-10pc-05477e8f",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1935,
     "maxPrice": 2205,
     "favorite": false
@@ -978,7 +978,7 @@
   {
     "name": "McWings® - 3pc",
     "slug": "mcwings-3pc-6d601a7c",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 745,
     "maxPrice": 795,
     "favorite": false
@@ -986,7 +986,7 @@
   {
     "name": "McWings® - 5pc",
     "slug": "mcwings-5pc-720d7f58",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1050,
     "maxPrice": 1320,
     "favorite": false
@@ -994,23 +994,23 @@
   {
     "name": "Mega Brekkie McWrap",
     "slug": "mega-brekkie-mcwrap-0419820c",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 890,
-    "maxPrice": 1140,
+    "maxPrice": 1315,
     "favorite": false
   },
   {
     "name": "Mighty McMuffin",
     "slug": "mighty-mcmuffin-dbc02ea9",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 730,
-    "maxPrice": 960,
+    "maxPrice": 1130,
     "favorite": false
   },
   {
     "name": "Monica's Marinara Sauce",
     "slug": "monica-s-marinara-sauce-1e508fe6",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -1018,15 +1018,15 @@
   {
     "name": "Mustard Sauce",
     "slug": "mustard-sauce-952e1d63",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
-    "maxPrice": 110,
+    "maxPrice": 115,
     "favorite": false
   },
   {
     "name": "Napkins",
     "slug": "napkins-7c04c70f",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 0,
     "maxPrice": 0,
     "favorite": false
@@ -1034,23 +1034,23 @@
   {
     "name": "OREO® McFlurry",
     "slug": "oreo-mcflurry-b8ba56d4",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 500,
-    "maxPrice": 615,
+    "maxPrice": 640,
     "favorite": false
   },
   {
     "name": "Orange Juice ",
     "slug": "orange-juice-36949b61",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 300,
-    "maxPrice": 570,
+    "maxPrice": 580,
     "favorite": false
   },
   {
     "name": "Pepper Packet",
     "slug": "pepper-packet-5cd7c5f5",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 0,
     "maxPrice": 0,
     "favorite": false
@@ -1058,33 +1058,33 @@
   {
     "name": "Plain Sundae",
     "slug": "plain-sundae-85240903",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 395,
-    "maxPrice": 500,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Popping Green Apple & Sprite ®",
     "slug": "popping-green-apple-sprite-d8e5de3f",
-    "storeCount": 504,
-    "minPrice": 530,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 695,
     "favorite": false
   },
   {
     "name": "Popping Mango Refresher",
     "slug": "popping-mango-refresher-3686d4ce",
-    "storeCount": 504,
-    "minPrice": 530,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 695,
     "favorite": false
   },
   {
     "name": "Quarter Pounder",
     "slug": "quarter-pounder-3d2051f1",
-    "storeCount": 956,
-    "minPrice": 770,
-    "maxPrice": 1000,
+    "storeCount": 1076,
+    "minPrice": 760,
+    "maxPrice": 1090,
     "favorite": true
   },
   {
@@ -1098,7 +1098,7 @@
   {
     "name": "RMHC $1 Donation",
     "slug": "rmhc-1-donation-203e39c3",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 100,
     "maxPrice": 100,
     "favorite": false
@@ -1106,7 +1106,7 @@
   {
     "name": "RMHC $10 Donation",
     "slug": "rmhc-10-donation-90ec33e7",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 375,
     "maxPrice": 1000,
     "favorite": false
@@ -1114,7 +1114,7 @@
   {
     "name": "RMHC $2 Donation",
     "slug": "rmhc-2-donation-61518b51",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 200,
     "maxPrice": 200,
     "favorite": false
@@ -1122,7 +1122,7 @@
   {
     "name": "RMHC $5 Donation",
     "slug": "rmhc-5-donation-760fd033",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 500,
     "maxPrice": 500,
     "favorite": false
@@ -1130,7 +1130,7 @@
   {
     "name": "Raisin Toast",
     "slug": "raisin-toast-1f41017f",
-    "storeCount": 922,
+    "storeCount": 1037,
     "minPrice": 165,
     "maxPrice": 395,
     "favorite": false
@@ -1138,7 +1138,7 @@
   {
     "name": "Ranch Sauce",
     "slug": "ranch-sauce-f6504225",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -1146,63 +1146,63 @@
   {
     "name": "Red Bull Dragonberry Energiser^",
     "slug": "red-bull-dragonberry-energiser-cb405f39",
-    "storeCount": 504,
-    "minPrice": 745,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 940,
     "favorite": false
   },
   {
     "name": "Red Bull Energy Drink 250ml^",
     "slug": "red-bull-energy-drink-250ml-ad6506fb",
-    "storeCount": 504,
-    "minPrice": 495,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 595,
     "favorite": false
   },
   {
     "name": "Red Bull Peach Boost Energiser^",
     "slug": "red-bull-peach-boost-energiser-ae22414b",
-    "storeCount": 504,
-    "minPrice": 745,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 940,
     "favorite": false
   },
   {
     "name": "Saja Boys Bacon & Egg McMuffin",
     "slug": "saja-boys-bacon-egg-mcmuffin-2d90fa3d",
-    "storeCount": 924,
+    "storeCount": 1039,
     "minPrice": 1060,
-    "maxPrice": 1575,
+    "maxPrice": 1800,
     "favorite": false
   },
   {
     "name": "Saja Boys Mighty McMuffin",
     "slug": "saja-boys-mighty-mcmuffin-815d5a65",
-    "storeCount": 924,
+    "storeCount": 1039,
     "minPrice": 1245,
-    "maxPrice": 1800,
+    "maxPrice": 2070,
     "favorite": false
   },
   {
     "name": "Saja Boys Sausage & Egg McMuffin",
     "slug": "saja-boys-sausage-egg-mcmuffin-6d2ee37e",
-    "storeCount": 924,
+    "storeCount": 1039,
     "minPrice": 1090,
-    "maxPrice": 1640,
+    "maxPrice": 1885,
     "favorite": false
   },
   {
     "name": "Saja Boys Sausage McMuffin",
     "slug": "saja-boys-sausage-mcmuffin-190a782b",
-    "storeCount": 924,
+    "storeCount": 1039,
     "minPrice": 1050,
-    "maxPrice": 1560,
+    "maxPrice": 1760,
     "favorite": false
   },
   {
     "name": "Salt Packet",
     "slug": "salt-packet-9b98a973",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 0,
     "maxPrice": 0,
     "favorite": false
@@ -1210,7 +1210,7 @@
   {
     "name": "Salted Caramel Frappé",
     "slug": "salted-caramel-frapp-042d74c3",
-    "storeCount": 955,
+    "storeCount": 1075,
     "minPrice": 540,
     "maxPrice": 750,
     "favorite": false
@@ -1218,23 +1218,23 @@
   {
     "name": "Sausage & Cheese McGriddles®",
     "slug": "sausage-cheese-mcgriddles-53dabeb4",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 695,
-    "maxPrice": 915,
+    "maxPrice": 1050,
     "favorite": false
   },
   {
     "name": "Sausage & Egg McMuffin",
     "slug": "sausage-egg-mcmuffin-5f769b17",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 595,
-    "maxPrice": 765,
+    "maxPrice": 900,
     "favorite": false
   },
   {
     "name": "Sausage McMuffin",
     "slug": "sausage-mcmuffin-b0d0c155",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 400,
     "maxPrice": 400,
     "favorite": false
@@ -1242,15 +1242,15 @@
   {
     "name": "Sausage, Egg & Cheese McGriddles®",
     "slug": "sausage-egg-cheese-mcgriddles-a8d3bb57",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 795,
-    "maxPrice": 965,
+    "maxPrice": 1100,
     "favorite": false
   },
   {
     "name": "Soft Serve Cone",
     "slug": "soft-serve-cone-2ef6f0f8",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 50,
     "maxPrice": 50,
     "favorite": false
@@ -1258,7 +1258,7 @@
   {
     "name": "Soft Serve Cone with Cadbury® Flake®",
     "slug": "soft-serve-cone-with-cadbury-flake-1f6e1d84",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 140,
     "maxPrice": 245,
     "favorite": false
@@ -1266,7 +1266,7 @@
   {
     "name": "Sourdough Toast",
     "slug": "sourdough-toast-8228ec3d",
-    "storeCount": 909,
+    "storeCount": 1026,
     "minPrice": 0,
     "maxPrice": 395,
     "favorite": false
@@ -1274,15 +1274,15 @@
   {
     "name": "Sparkling Water",
     "slug": "sparkling-water-f4935ad1",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 250,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Spicy Buffalo Sauce",
     "slug": "spicy-buffalo-sauce-6ec725ab",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -1290,15 +1290,15 @@
   {
     "name": "Spicy Chicken McWrap",
     "slug": "spicy-chicken-mcwrap-8be36bc8",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 1065,
-    "maxPrice": 1340,
+    "maxPrice": 1395,
     "favorite": false
   },
   {
     "name": "Spicy Glazed McWings - 5pc ",
     "slug": "spicy-glazed-mcwings-5pc-9d2e884c",
-    "storeCount": 7,
+    "storeCount": 8,
     "minPrice": 1230,
     "maxPrice": 1430,
     "favorite": false
@@ -1306,7 +1306,7 @@
   {
     "name": "Spicy Glazed McWings® - 10pc ",
     "slug": "spicy-glazed-mcwings-10pc-db48f91b",
-    "storeCount": 7,
+    "storeCount": 8,
     "minPrice": 2265,
     "maxPrice": 2465,
     "favorite": false
@@ -1314,7 +1314,7 @@
   {
     "name": "Spicy Glazed McWings® - 3pc ",
     "slug": "spicy-glazed-mcwings-3pc-c308abff",
-    "storeCount": 7,
+    "storeCount": 8,
     "minPrice": 845,
     "maxPrice": 895,
     "favorite": false
@@ -1322,7 +1322,7 @@
   {
     "name": "Spicy Saja Boys Bacon & Egg McMuffin",
     "slug": "spicy-saja-boys-bacon-egg-mcmuffin-ea065ef5",
-    "storeCount": 32,
+    "storeCount": 37,
     "minPrice": 1390,
     "maxPrice": 1560,
     "favorite": false
@@ -1330,7 +1330,7 @@
   {
     "name": "Spicy Saja Boys Mighty McMuffin",
     "slug": "spicy-saja-boys-mighty-mcmuffin-270da862",
-    "storeCount": 32,
+    "storeCount": 37,
     "minPrice": 1565,
     "maxPrice": 1805,
     "favorite": false
@@ -1338,7 +1338,7 @@
   {
     "name": "Spicy Saja Boys Sausage & Egg McMuffin",
     "slug": "spicy-saja-boys-sausage-egg-mcmuffin-8c43e855",
-    "storeCount": 32,
+    "storeCount": 37,
     "minPrice": 1435,
     "maxPrice": 1565,
     "favorite": false
@@ -1346,7 +1346,7 @@
   {
     "name": "Spicy Saja Boys Sausage McMuffin",
     "slug": "spicy-saja-boys-sausage-mcmuffin-f06c1ab6",
-    "storeCount": 32,
+    "storeCount": 37,
     "minPrice": 1350,
     "maxPrice": 1525,
     "favorite": false
@@ -1354,39 +1354,39 @@
   {
     "name": "Sprite®",
     "slug": "sprite-fa35fcbc",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 295,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Strawberry Shake",
     "slug": "strawberry-shake-25e51585",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 460,
-    "maxPrice": 640,
+    "maxPrice": 775,
     "favorite": false
   },
   {
     "name": "Strawberry Sundae",
     "slug": "strawberry-sundae-8f5ff7b3",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 400,
-    "maxPrice": 500,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Strawberry Watermelon Refresher",
     "slug": "strawberry-watermelon-refresher-7b7011de",
-    "storeCount": 504,
-    "minPrice": 500,
+    "storeCount": 542,
+    "minPrice": 0,
     "maxPrice": 695,
     "favorite": false
   },
   {
     "name": "Sweet 'n Sour Sauce",
     "slug": "sweet-n-sour-sauce-bbda9bcc",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -1394,7 +1394,7 @@
   {
     "name": "Tartare Sauce",
     "slug": "tartare-sauce-6aabb875",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 55,
     "maxPrice": 115,
     "favorite": false
@@ -1402,7 +1402,7 @@
   {
     "name": "The McSmart Meal",
     "slug": "the-mcsmart-meal-02eb9c05",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 695,
     "maxPrice": 695,
     "favorite": false
@@ -1410,31 +1410,31 @@
   {
     "name": "Triple Cheeseburger",
     "slug": "triple-cheeseburger-c343f9b0",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 795,
-    "maxPrice": 1050,
+    "maxPrice": 1255,
     "favorite": false
   },
   {
     "name": "Vanilla Coke®",
     "slug": "vanilla-coke-9a4e49f0",
-    "storeCount": 956,
+    "storeCount": 1074,
     "minPrice": 295,
-    "maxPrice": 470,
+    "maxPrice": 520,
     "favorite": false
   },
   {
     "name": "Vanilla Shake",
     "slug": "vanilla-shake-fe5769c1",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 460,
-    "maxPrice": 640,
+    "maxPrice": 775,
     "favorite": false
   },
   {
     "name": "Whipped Butter",
     "slug": "whipped-butter-e794fa76",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 0,
     "maxPrice": 70,
     "favorite": false
@@ -1442,7 +1442,7 @@
   {
     "name": "Zoetic Earl Grey Tea",
     "slug": "zoetic-earl-grey-tea-6fc03d1b",
-    "storeCount": 954,
+    "storeCount": 1074,
     "minPrice": 290,
     "maxPrice": 535,
     "favorite": false
@@ -1450,7 +1450,7 @@
   {
     "name": "Zoetic English Breakfast Tea",
     "slug": "zoetic-english-breakfast-tea-cf380f54",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 290,
     "maxPrice": 535,
     "favorite": false
@@ -1458,7 +1458,7 @@
   {
     "name": "Zoetic Green Tea",
     "slug": "zoetic-green-tea-d50ed1bb",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 290,
     "maxPrice": 535,
     "favorite": false
@@ -1466,7 +1466,7 @@
   {
     "name": "Zoetic Peppermint Tea",
     "slug": "zoetic-peppermint-tea-75051d5f",
-    "storeCount": 956,
+    "storeCount": 1076,
     "minPrice": 290,
     "maxPrice": 535,
     "favorite": false

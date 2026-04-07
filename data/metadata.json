@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-04-07T13:23:38Z",
-  "restaurantCount": 956,
+  "generatedAt": "2026-04-07T13:48:15Z",
+  "restaurantCount": 1076,
   "itemCount": 184,
   "favorites": [
     "Big Mac",
@@ -13,7 +13,7 @@
     "lonStep": 0.75
   },
   "workers": {
-    "discovery": 16,
-    "menus": 16
+    "discovery": 32,
+    "menus": 32
   }
 }
