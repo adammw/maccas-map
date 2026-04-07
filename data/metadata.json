@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-04-07T13:23:38Z",
+  "restaurantCount": 956,
+  "itemCount": 184,
+  "favorites": [
+    "Big Mac",
+    "Cheeseburger",
+    "Quarter Pounder"
+  ],
+  "effectiveSearchRadiusMeters": 50000,
+  "seedGrid": {
+    "latStep": 0.75,
+    "lonStep": 0.75
+  },
+  "workers": {
+    "discovery": 16,
+    "menus": 16
+  }
+}

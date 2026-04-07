@@ -1,0 +1,46 @@
+{
+  "name": "Spicy Glazed McWings - 5pc ",
+  "slug": "spicy-glazed-mcwings-5pc-9d2e884c",
+  "storeCount": 7,
+  "minPrice": 1230,
+  "maxPrice": 1430,
+  "prices": {
+    "950423": 1240,
+    "950540": 1240,
+    "950872": 1430,
+    "951046": 1250,
+    "951293": 1430,
+    "951380": 1280,
+    "951393": 1230
+  },
+  "stateStats": {
+    "NSW": {
+      "name": "New South Wales",
+      "storeCount": 3,
+      "minPrice": 1250,
+      "medianPrice": 1430,
+      "maxPrice": 1430
+    },
+    "VIC": {
+      "name": "Victoria",
+      "storeCount": 2,
+      "minPrice": 1240,
+      "medianPrice": 1240.0,
+      "maxPrice": 1240
+    },
+    "QLD": {
+      "name": "Queensland",
+      "storeCount": 1,
+      "minPrice": 1230,
+      "medianPrice": 1230,
+      "maxPrice": 1230
+    },
+    "SA": {
+      "name": "South Australia",
+      "storeCount": 1,
+      "minPrice": 1280,
+      "medianPrice": 1280,
+      "maxPrice": 1280
+    }
+  }
+}

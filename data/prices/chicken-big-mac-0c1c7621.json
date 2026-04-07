@@ -1,0 +1,19 @@
+{
+  "name": "Chicken Big Mac",
+  "slug": "chicken-big-mac-0c1c7621",
+  "storeCount": 1,
+  "minPrice": 1070,
+  "maxPrice": 1070,
+  "prices": {
+    "950560": 1070
+  },
+  "stateStats": {
+    "NSW": {
+      "name": "New South Wales",
+      "storeCount": 1,
+      "minPrice": 1070,
+      "medianPrice": 1070,
+      "maxPrice": 1070
+    }
+  }
+}

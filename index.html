@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>McDonald's Australia Price Map</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23b82318'/%3E%3Cpath d='M18 50V26c0-8 3-14 7-14s7 6 7 14v24h-5V27c0-5-1.2-8-2-8s-2 3-2 8v23Zm14 0V26c0-8 3-14 7-14s7 6 7 14v24h-5V27c0-5-1.2-8-2-8s-2 3-2 8v23Z' fill='%23f0b429'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <link href="./styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="shell">
+    <aside class="panel">
+      <p class="eyebrow">McDonald's Australia</p>
+      <h1>Closest-store price map</h1>
+      <p class="intro">
+        Each polygon shows the area where that restaurant is the closest McDonald's.
+        Fill colour is based on the selected item's pickup price.
+      </p>
+
+      <section class="control-block">
+        <label class="control-label" for="item-input">Item</label>
+        <div class="combobox">
+          <input id="item-input" type="text" autocomplete="off" spellcheck="false" aria-expanded="false" aria-controls="suggestions" placeholder="Search menu items">
+          <button id="combobox-toggle" type="button" aria-label="Toggle item suggestions">▾</button>
+          <div id="suggestions" class="suggestions" hidden></div>
+        </div>
+        <div id="favorites" class="favorites"></div>
+      </section>
+
+      <section class="control-block stats-grid">
+        <div>
+          <span class="stat-label">Selected item</span>
+          <strong id="selected-item">Big Mac</strong>
+        </div>
+        <div>
+          <span class="stat-label">Stores priced</span>
+          <strong id="priced-count">0</strong>
+        </div>
+        <div>
+          <span class="stat-label">Min</span>
+          <strong id="price-min">N/A</strong>
+        </div>
+        <div>
+          <span class="stat-label">Max</span>
+          <strong id="price-max">N/A</strong>
+        </div>
+      </section>
+
+      <section class="control-block">
+        <div class="legend-head">
+          <span class="control-label">Legend</span>
+          <span id="legend-range">Waiting for data</span>
+        </div>
+        <div class="legend-scale" id="legend-scale"></div>
+        <div class="legend-note">Grey areas do not have a price for the selected item.</div>
+      </section>
+
+      <section class="control-block">
+        <div class="legend-head">
+          <span class="control-label">State Prices</span>
+          <span id="state-stats-summary">Waiting for data</span>
+        </div>
+        <div id="state-stats" class="state-stats"></div>
+      </section>
+
+      <section class="control-block status-block">
+        <div id="status">Loading cached map data…</div>
+      </section>
+    </aside>
+
+    <main class="map-shell">
+      <div id="map"></div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

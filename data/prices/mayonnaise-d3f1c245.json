@@ -1,0 +1,19 @@
+{
+  "name": "Mayonnaise",
+  "slug": "mayonnaise-d3f1c245",
+  "storeCount": 1,
+  "minPrice": 70,
+  "maxPrice": 70,
+  "prices": {
+    "951464": 70
+  },
+  "stateStats": {
+    "VIC": {
+      "name": "Victoria",
+      "storeCount": 1,
+      "minPrice": 70,
+      "medianPrice": 70,
+      "maxPrice": 70
+    }
+  }
+}

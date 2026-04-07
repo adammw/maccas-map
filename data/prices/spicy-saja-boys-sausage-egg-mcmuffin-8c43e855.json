@@ -1,0 +1,71 @@
+{
+  "name": "Spicy Saja Boys Sausage & Egg McMuffin",
+  "slug": "spicy-saja-boys-sausage-egg-mcmuffin-8c43e855",
+  "storeCount": 32,
+  "minPrice": 1435,
+  "maxPrice": 1565,
+  "prices": {
+    "950193": 1460,
+    "950221": 1435,
+    "950249": 1460,
+    "950275": 1475,
+    "950307": 1480,
+    "950538": 1475,
+    "950540": 1480,
+    "950552": 1510,
+    "950617": 1560,
+    "950748": 1440,
+    "950907": 1460,
+    "950911": 1565,
+    "950995": 1445,
+    "951043": 1435,
+    "951099": 1490,
+    "951139": 1480,
+    "951154": 1450,
+    "951171": 1515,
+    "951145": 1435,
+    "951170": 1505,
+    "951227": 1445,
+    "951297": 1480,
+    "951292": 1540,
+    "951338": 1470,
+    "951373": 1520,
+    "951494": 1470,
+    "951475": 1480,
+    "951569": 1445,
+    "951829": 1525,
+    "951990": 1540,
+    "952090": 1525,
+    "952034": 1460
+  },
+  "stateStats": {
+    "NSW": {
+      "name": "New South Wales",
+      "storeCount": 7,
+      "minPrice": 1435,
+      "medianPrice": 1480,
+      "maxPrice": 1525
+    },
+    "VIC": {
+      "name": "Victoria",
+      "storeCount": 16,
+      "minPrice": 1435,
+      "medianPrice": 1460.0,
+      "maxPrice": 1515
+    },
+    "QLD": {
+      "name": "Queensland",
+      "storeCount": 8,
+      "minPrice": 1470,
+      "medianPrice": 1530.0,
+      "maxPrice": 1565
+    },
+    "WA": {
+      "name": "Western Australia",
+      "storeCount": 1,
+      "minPrice": 1470,
+      "medianPrice": 1470,
+      "maxPrice": 1470
+    }
+  }
+}
